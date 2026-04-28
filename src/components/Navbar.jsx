@@ -4,7 +4,7 @@ import { menuConfig } from "@/lib/menuConfig";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-function Dashboard() {
+function Navbar() {
   const [role, setRole] = useState(null);
   const router = useRouter()
   
@@ -47,4 +47,4 @@ function Dashboard() {
   );
 }
 
-export default Dashboard;
+export default Navbar;
