@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import ProtectedRoute from "@/components/ProtectedRoute";
 
-export default function ({children}) {
+export default function MycoursesLayout({children}) {
   return(
     <ProtectedRoute>
       <div className="flex flex-col min-h-screen">

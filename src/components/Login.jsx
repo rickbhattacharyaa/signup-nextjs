@@ -60,6 +60,8 @@ function Login() {
 
         <label htmlFor="email"  className="text-sm font-semibold mt-2">Email</label>
         <input 
+        id='email'
+        name='email'
         type="text"
         value={email}
         placeholder='Enter your Email'
@@ -70,6 +72,8 @@ function Login() {
 
          <label htmlFor="password" className="text-sm font-semibold mt-2">Password</label>
         <input 
+        id='password'
+        name='password'
         type="text"
         value={password}
         placeholder='Enter your password'

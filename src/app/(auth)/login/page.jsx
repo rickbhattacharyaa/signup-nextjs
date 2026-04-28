@@ -4,7 +4,9 @@ import PublicRoute from '@/components/PublicRoute'
 function LoginPage() {
   return (
   <div className='bg-gray-400'>
-    <PublicRoute><Login /></PublicRoute>
+    <PublicRoute>
+      <Login />
+    </PublicRoute>
     
   </div>
     

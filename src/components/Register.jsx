@@ -79,6 +79,8 @@ function Register() {
             className="border rounded-2xl p-10 w-100 bg-blue-200 flex flex-col">
         <label htmlFor="name" className="text-sm font-semibold">Name</label>
         <input 
+        id='name'
+        name='name'
         type="text"
         value={name}
         placeholder='Enter your Name'
@@ -89,6 +91,8 @@ function Register() {
 
         <label htmlFor="email"  className="text-sm font-semibold mt-2">Email</label>
         <input 
+        id='email'
+        name='email'
         type="text"
         value={email}
         placeholder='Enter your Email'
@@ -99,6 +103,8 @@ function Register() {
 
          <label htmlFor="password" className="text-sm font-semibold mt-2">Password</label>
         <input 
+        id='password'
+        name='password'
         type="text"
         value={password}
         placeholder='Enter your password'

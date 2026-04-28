@@ -5,7 +5,9 @@ function RegisterPage() {
   console.log("this is server component")
   return (
     <div className='bg-gray-400'>
-      <PublicRoute><Register /></PublicRoute>
+      <PublicRoute>
+        <Register />
+      </PublicRoute>
       
     </div>
   )
