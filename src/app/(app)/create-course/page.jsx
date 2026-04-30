@@ -19,7 +19,7 @@ function page() {
         
         className="border rounded-xl bg-gray-300 p-2 mt-2"
          />
-        {/* {errors.email && <p className="text-red-500 text-sm">{errors.email}</p>} */}
+        
 
          <label htmlFor="courseDescription" className="text-sm font-semibold mt-2">Course Description</label>
         <input 
@@ -31,7 +31,7 @@ function page() {
       
         className="border rounded-xl bg-gray-300 p-2 mt-2"
          />
-        {/* {errors.password && <p className="text-red-500 text-sm">{errors.password}</p>} */}
+        
         
         <label htmlFor="courseTeacher" className="text-sm font-semibold mt-2">Course Teacher Name</label>
         <input 

@@ -12,5 +12,12 @@
     "courseDescription": "This is system design course",
     "courseTeacher": "Rick Bhattacharya",
     "coursePrice": "1000"
+  },
+  {
+    "id": 1777543286232,
+    "courseName": "cpp",
+    "courseDescription": "this is cpp course",
+    "courseTeacher": "rick",
+    "coursePrice": "200"
   }
 ]
