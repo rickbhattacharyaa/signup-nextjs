@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1777538887474,
+    "courseName": "java",
+    "courseDescription": "java",
+    "courseTeacher": "java",
+    "coursePrice": "12"
+  },
+  {
+    "id": 1777538991525,
+    "courseName": "system design",
+    "courseDescription": "This is system design course",
+    "courseTeacher": "Rick Bhattacharya",
+    "coursePrice": "1000"
+  }
+]
